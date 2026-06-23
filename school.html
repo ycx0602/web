@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title></title>
+    <style>
+        .box1{
+            height: 60px;
+            background: #4D9FFF;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+        .box1 ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap:12px;
+            height: 100%;
+            list-style: none;
+            padding:0;
+            margin:0;
+        }
+        .box1 li a{
+            display:block;
+            width:140px;
+            height:45px;
+            line-height:45px;
+            text-align:center;
+            background:#fff;
+            color:#0066CC;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+        .box1 li a:hover{
+            background:#0066CC;
+            color:#fff;
+            transition:0.3s;
+        }
+        #bigbox{
+            width:1000px;
+            margin:30px auto;
+            padding:20px;
+            border:1px solid #ccc;
+            background:#fff;
+        }
+        .school-wrap{
+            width: 850px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: 200px 200px;
+            gap:12px;
+        }
+        .item{
+            position: relative;
+            width:100%;
+            height:100%;
+            perspective: 1000px;
+        }
+        .card{
+            width:100%;
+            height:100%;
+            position:absolute;
+            transform-style: preserve-3d;
+            transition: all 0.6s ease;
+        }
+        .item:hover .card{
+            transform: rotateY(180deg);
+        }
+        .front,.back{
+            width:100%;
+            height:100%;
+            position:absolute;
+            backface-visibility: hidden;
+            border-radius: 8px;
+            overflow:hidden;
+        }
+        .back{
+            transform: rotateY(180deg);
+        }
+        .front img,.back img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+    </style>
+</head>
+<body>
+    <div id="bigbox">
+        <div class="box1">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="2.html">我的家乡</a></li>
+                <li><a href="school.html">我的学校</a></li>
+                <li><a href="#">给我留言</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </div>
+
+        <h2 style="text-align:center;margin:30px 0;">武汉生物工程学院</h2>
+        <p style="text-align:center;margin-bottom:20px;">鼠标悬停卡片翻转查看校园风景</p>
+        <div class="school-wrap">
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name1.png" alt="武字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing1.png" alt="校园风景1">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name2.png" alt="汉字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing2.png" alt="校园风景2">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name3.png" alt="生字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing3.png" alt="校园风景3">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name4.png" alt="物字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing4.png" alt="校园风景4">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name5.png" alt="工字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing5.png" alt="校园风景5">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name6.png" alt="程字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing6.png" alt="校园风景6">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name7.png" alt="学字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing7.png" alt="校园风景7">
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <div class="card">
+                    <div class="front">
+                        <img src="tupian/name8.png" alt="院字书法">
+                    </div>
+                    <div class="back">
+                        <img src="tupian/fengjing8.png" alt="校园风景8">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

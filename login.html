@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>登录页面</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            box-sizing: border-box;
+        }
+        #bigbox{
+            width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background: #fff;
+        }
+        .box1{
+            height: 60px;
+            background: #4D9FFF;
+            border-radius: 6px;
+            margin-bottom: 40px;
+        }
+        .box1 ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            height: 100%;
+        }
+        .box1 li a{
+            display: block;
+            width: 140px;
+            height: 45px;
+            line-height: 45px;
+            text-align: center;
+            background: #fff;
+            color: #0066CC;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+        .box1 li a:hover{
+            background: #0066CC;
+            color: #fff;
+            transition: 0.3s;
+        }
+        .login-box{
+            width: 400px;
+            margin: 0 auto;
+            border: 1px solid #999;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .item{
+            margin-bottom: 20px;
+        }
+        label{
+            display: block;
+            margin-bottom: 8px;
+        }
+        input{
+            width: 100%;
+            height: 40px;
+            padding: 0 10px;
+            font-size: 16px;
+        }
+        button{
+            width: 100%;
+            height: 42px;
+            background: #4D9FFF;
+            border: none;
+            color: #fff;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background: #0066CC;
+        }
+    </style>
+</head>
+<body>
+    <div id="bigbox">
+        <div class="box1">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="2.html">我的家乡</a></li>
+                <li><a href="school.html">我的学校</a></li>
+                <li><a href="#">给我留言</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </div>
+        <div class="login-box">
+            <h2>用户登录</h2>
+            <div class="item">
+                <label>用户名</label>
+                <input type="text" placeholder="请输入用户名">
+            </div>
+            <div class="item">
+                <label>密码</label>
+                <input type="password" placeholder="请输入密码">
+            </div>
+            <button onclick="login()">登录</button>
+        </div>
+    </div>
+    <script>
+function login(){
+    alert("登录成功，即将返回首页");
+    location.href = "1.html";
+}
+    </script>
+</body>
+</html>

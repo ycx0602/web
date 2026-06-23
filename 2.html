@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的家乡-九江</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        #bigbox {
+            width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background: #fff;
+        }
+        .box1 {
+            height: 60px;
+            background: #4D9FFF;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+        .box1 ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            height: 100%;
+        }
+        .box1 li a {
+            display: block;
+            width: 140px;
+            height: 45px;
+            line-height: 45px;
+            text-align: center;
+            background: #fff;
+            color: #0066CC;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+        .box1 li a:hover {
+            background: #0066CC;
+            color: #fff;
+            transition: 0.3s;
+        }
+        .sponge-box {
+            width: 100%;
+            height: 80px;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        .sponge {
+            width: 70px;
+            height: 70px;
+            position: absolute;
+            animation: move 8s infinite alternate linear;
+        }
+        @keyframes move {
+            0% {
+                left: 0;
+            }
+            100% {
+                left: calc(100% - 70px);
+            }
+        }
+        .map-container {
+            position: relative;
+            width: 800px;
+            margin: 30px auto;
+            overflow: visible;
+        }
+        .map-container img {
+            width: 100%;
+            border: 3px solid #666;
+            box-shadow: 5px 5px 10px #999;
+            clip-path: inset(0 0 12% 0);
+        }
+        .hotspot {
+            position: absolute;
+            width: 120px;
+            height: 60px;
+            text-align: center;
+            line-height: 60px;
+            cursor: pointer;
+            color: #000;
+            font-weight: bold;
+            font-size: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .food-popup {
+            display: none;
+            position: absolute;
+            top: -140px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            padding: 10px;
+            background: #fff;
+            border: 2px solid #4D9FFF;
+            border-radius: 8px;
+            box-shadow: 3px 3px 8px #999;
+            z-index: 10;
+        }
+        .food-popup img {
+            width: 100%;
+            border: none;
+            box-shadow: none;
+        }
+        .hotspot:hover .food-popup {
+            display: block;
+        }
+        .xiushui    { top: 55%; left: 18%; }
+        .wuning     { top: 45%; left: 32%; }
+        .ruichang   { top: 32%; left: 43%; }
+        .de'an      { top: 38%; left: 52%; }
+        .yongxiu    { top: 42%; left: 57%; }
+        .chaisang   { top: 28%; left: 58%; }
+        .xunyang    { top: 26%; left: 63%; }
+        .lianxi     { top: 27%; left: 68%; }
+        .gongqing   { top: 43%; left: 62%; }
+        .lushan     { top: 38%; left: 67%; }
+        .duchang    { top: 38%; left: 78%; }
+        .hukou      { top: 28%; left: 73%; }
+        .pengze     { top: 25%; left: 85%; }
+    </style>
+</head>
+
+<body>
+    <div id="bigbox">
+        <div class="box1">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="2.html">我的家乡</a></li>
+                <li><a href="school.html">我的学校</a></li>
+                <li><a href="#">给我留言</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </div>
+
+        <div class="sponge-box">
+            <img class="sponge" src="tupian/haimianbaobao.gif" alt="海绵宝宝">
+        </div>
+
+        <div class="content">
+            <h3 style="text-align:center;">我的家乡 — 九江</h3>
+
+            <div class="map-container">
+                <img src="C:\Users\Administrator\Desktop\web网页开发\图片\c3db28792e26ffa233b4f035f926a2dd.jpg" alt="九江地图">
+
+                <div class="hotspot xiushui">
+                    修水县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\18a7bc5f0ab5bef78195f12f627c67d9.jpg" alt="修水哨子">
+                        <p>修水哨子</p>
+                    </div>
+                </div>
+                <div class="hotspot wuning">
+                    武宁县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\e813647292f83ccd3b8cb161d7f2a69f.jpg" alt="武宁棍子鱼">
+                        <p>武宁棍子鱼</p>
+                    </div>
+                </div>
+                <div class="hotspot ruichang">
+                    瑞昌市
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\f45933bf6fc86bfdddf41a0ff544ec4a.jpg" alt="瑞昌山药">
+                        <p>瑞昌山药</p>
+                    </div>
+                </div>
+                <div class="hotspot de'an">
+                    德安县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\e813647292f83ccd3b8cb161d7f2a69f.jpg" alt="德安特色点心">
+                        <p>德安特色点心</p>
+                    </div>
+                </div>
+                <div class="hotspot yongxiu">
+                    永修县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\31124543b09263b6aeea716fbb6db46f.jpg" alt="永修云雾茶">
+                        <p>永修云雾茶</p>
+                    </div>
+                </div>
+                <div class="hotspot chaisang">
+                    柴桑区
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\c58af75c2702a505dec38d190abe381f.jpg" alt="柴桑腊味">
+                        <p>柴桑腊味</p>
+                    </div>
+                </div>
+                <div class="hotspot xunyang">
+                    浔阳区
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\e813647292f83ccd3b8cb161d7f2a69f.jpg" alt="九江茶饼">
+                        <p>九江茶饼</p>
+                    </div>
+                </div>
+                <div class="hotspot lianxi">
+                    濂溪区
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\cb596bc9c4ad61677acaea3beb4cafa0.jpg" alt="濂溪豆制品">
+                        <p>濂溪豆制品</p>
+                    </div>
+                </div>
+                <div class="hotspot gongqing">
+                    共青城
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\c58af75c2702a505dec38d190abe381f.jpg" alt="共青板鸭">
+                        <p>共青板鸭</p>
+                    </div>
+                </div>
+                <div class="hotspot lushan">
+                    庐山市
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\31124543b09263b6aeea716fbb6db46f.jpg" alt="庐山云雾茶">
+                        <p>庐山云雾茶</p>
+                    </div>
+                </div>
+                <div class="hotspot duchang">
+                    都昌县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\cb596bc9c4ad61677acaea3beb4cafa0.jpg" alt="都昌豆参">
+                        <p>都昌豆参</p>
+                    </div>
+                </div>
+                <div class="hotspot hukou">
+                    湖口县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\e5c1e9014f5a22bd3169c2a9df7466b4.jpg" alt="湖口水产">
+                        <p>湖口水产</p>
+                    </div>
+                </div>
+                <div class="hotspot pengze">
+                    彭泽县
+                    <div class="food-popup">
+                        <img src="C:\Users\Administrator\Desktop\web网页开发\图片\e5c1e9014f5a22bd3169c2a9df7466b4.jpg" alt="彭泽鲫鱼">
+                        <p>彭泽鲫鱼</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
